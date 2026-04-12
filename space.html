@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Spacebooking — Афиша концертов</title>
+    
+    <!-- Подключение шрифтов -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cosmic-bg"></div>
+    <div class="stars"></div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-rocket logo-icon"></i>
+                <span class="logo-text">SPACEBOOKING</span>
+            </div>
+            <div class="nav-links">
+                <a href="#">Афиша</a>
+                <a href="#">Артисты</a>
+                <a href="#">О нас</a>
+                <a href="#">Контакты</a>
+            </div>
+            <a href="#" class="btn btn-outline"><i class="fas fa-ticket-alt"></i> Мои билеты</a>
+        </header>
+
+        <section class="hero">
+            <div class="hero-badge">
+                <i class="fas fa-calendar-alt" style="margin-right: 8px;"></i> Сезон 2025
+            </div>
+            <h1 class="hero-title">Афиша концертов</h1>
+            <p class="hero-desc">Космические выступления в твоем городе. Покупай билеты онлайн за 2 минуты.</p>
+        </section>
+
+        <!-- Фильтр по городам -->
+        <div class="city-filter">
+            <button class="city-btn active" data-city="all">Все города</button>
+            <button class="city-btn" data-city="Москва">Москва</button>
+            <button class="city-btn" data-city="Санкт-Петербург">Санкт-Петербург</button>
+            <button class="city-btn" data-city="Казань">Казань</button>
+            <button class="city-btn" data-city="Екатеринбург">Екатеринбург</button>
+            <button class="city-btn" data-city="Нефтекамск">Нефтекамск</button>
+            <button class="city-btn" data-city="Новосибирск">Новосибирск</button>
+        </div>
+
+        <!-- Сетка с концертами (АФИША) -->
+        <section>
+            <h2 class="section-title">
+                <i class="fas fa-meteor" style="color: #a78bfa; margin-right: 12px;"></i>
+                Ближайшие события
+            </h2>
+            <div class="poster-grid" id="eventsGrid">
+                
+                <!-- Карточка 1: code80 в Нефтекамске -->
+                <div class="event-card" data-city="Нефтекамск">
+                    <div class="event-date">
+                        <i class="far fa-calendar-check"></i>
+                        2 мая 2025 • 19:00
+                    </div>
+                    <div class="event-artist">code80</div>
+                    <div class="event-venue">
+                        <i class="fas fa-map-pin"></i>
+                        "Моёт"
+                    </div>
+                    <div class="event-city">
+                        <i class="fas fa-location-dot"></i> Нефтекамск
+                    </div>
+                    <div class="event-footer">
+                        <div class="event-price">
+                            1200 <small>₽</small>
+                        </div>
+                        <a href="#" class="btn btn-small">Купить билет</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="event-card" data-city="Москва">
+                    <div class="event-date">
+                        <i class="far fa-calendar-check"></i>
+                        10 мая 2025 • 20:00
+                    </div>
+                    <div class="event-artist">MACAN</div>
+                    <div class="event-venue">
+                        <i class="fas fa-map-pin"></i>
+                        VK Stadium
+                    </div>
+                    <div class="event-city">
+                        <i class="fas fa-location-dot"></i> Москва
+                    </div>
+                    <div class="event-footer">
+                        <div class="event-price">
+                            2500 <small>₽</small>
+                        </div>
+                        <a href="#" class="btn btn-small">Купить билет</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="event-card" data-city="Москва">
+                    <div class="event-date">
+                        <i class="far fa-calendar-check"></i>
+                        15 мая 2025 • 19:00
+                    </div>
+                    <div class="event-artist">Zivert</div>
+                    <div class="event-venue">
+                        <i class="fas fa-map-pin"></i>
+                        КЗ «Москва»
+                    </div>
+                    <div class="event-city">
+                        <i class="fas fa-location-dot"></i> Москва
+                    </div>
+                    <div class="event-footer">
+                        <div class="event-price">
+                            3500 <small>₽</small>
+                        </div>
+                        <a href="#" class="btn btn-small">Купить билет</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="event-card" data-city="Санкт-Петербург">
+                    <div class="event-date">
+                        <i class="far fa-calendar-check"></i>
+                        22 мая 2025 • 20:00
+                    </div>
+                    <div class="event-artist">Три дня дождя</div>
+                    <div class="event-venue">
+                        <i class="fas fa-map-pin"></i>
+                        A2 Green Concert
+                    </div>
+                    <div class="event-city">
+                        <i class="fas fa-location-dot"></i> Санкт-Петербург
+                    </div>
+                    <div class="event-footer">
+                        <div class="event-price">
+                            1800 <small>₽</small>
+                        </div>
+                        <a href="#" class="btn btn-small">Купить билет</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="event-card" data-city="Казань">
+                    <div class="event-date">
+                        <i class="far fa-calendar-check"></i>
+                        5 июня 2025 • 19:00
+                    </div>
+                    <div class="event-artist">IOWA</div>
+                    <div class="event-venue">
+                        <i class="fas fa-map-pin"></i>
+                        Дворец Спорта
+                    </div>
+                    <div class="event-city">
+                        <i class="fas fa-location-dot"></i> Казань
+                    </div>
+                    <div class="event-footer">
+                        <div class="event-price">
+                            2000 <small>₽</small>
+                        </div>
+                        <a href="#" class="btn btn-small">Купить билет</a>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="event-card" data-city="Екатеринбург">
+                    <div class="event-date">
+                        <i class="far fa-calendar-check"></i>
+                        12 июня 2025 • 18:00
+                    </div>
+                    <div class="event-artist">The Hatters</div>
+                    <div class="event-venue">
+                        <i class="fas fa-map-pin"></i>
+                        Tele-Club
+                    </div>
+                    <div class="event-city">
+                        <i class="fas fa-location-dot"></i> Екатеринбург
+                    </div>
+                    <div class="event-footer">
+                        <div class="event-price">
+                            2200 <small>₽</small>
+                        </div>
+                        <a href="#" class="btn btn-small">Купить билет</a>
+                    </div>
+                </div>
+
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="#" class="btn btn-outline" style="padding: 14px 40px;">
+                    Показать еще <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Баннер с популярными артистами -->
+        <div class="artists-banner">
+            <h3><i class="fas fa-star" style="color: #fbbf24; margin-right: 8px;"></i> На сцене Spacebooking</h3>
+            <div class="artist-tags">
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> Баста</span>
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> Zivert</span>
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> MACAN</span>
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> IOWA</span>
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> The Hatters</span>
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> Miyagi & Andy</span>
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> Три дня дождя</span>
+                <span class="artist-tag"><i class="fas fa-microphone-alt"></i> code80</span>
+            </div>
+            <p style="color: #a78bfa; margin-top: 30px;">...и еще более 50 артистов в ротации</p>
+        </div>
+
+        <!-- Подписка на новости -->
+        <div class="subscribe-section">
+            <h2>Не пропусти концерт</h2>
+            <p>Подпишись на рассылку и узнавай о старте продаж первым</p>
+            <form class="subscribe-form" id="subscribeForm">
+                <input type="email" placeholder="Твой e-mail" required>
+                <button type="submit" class="btn">Подписаться <i class="fas fa-bell"></i></button>
+            </form>
+            <p style="font-size: 12px; color: #64748b; margin-top: 16px;">Никакого спама, только анонсы и секретные промокоды</p>
+        </div>
+
+        <footer>
+            <div class="logo" style="justify-content: center; margin-bottom: 20px;">
+                <i class="fas fa-rocket logo-icon"></i>
+                <span class="logo-text">SPACEBOOKING</span>
+            </div>
+            <div class="footer-links">
+                <a href="#">Афиша</a>
+                <a href="#">О компании</a>
+                <a href="#">Организаторам</a>
+                <a href="#">Возврат билетов</a>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Контакты</a>
+            </div>
+            <div style="margin: 30px 0; display: flex; gap: 24px; justify-content: center;">
+                <a href="#" style="color: #64748b; font-size: 22px;"><i class="fab fa-vk"></i></a>
+                <a href="#" style="color: #64748b; font-size: 22px;"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" style="color: #64748b; font-size: 22px;"><i class="fab fa-youtube"></i></a>
+                <a href="#" style="color: #64748b; font-size: 22px;"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>© 2025 Spacebooking. Все права защищены.</p>
+            <p style="margin-top: 12px; font-size: 14px;">
+                <i class="fas fa-headset"></i> Служба поддержки: support@spacebooking.ru | 8 (800) 555-35-35
+            </p>
+        </footer>
+    </div>
+
+    <!-- Подключение JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
